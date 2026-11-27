@@ -1,0 +1,1366 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>妓女从良的教师妈妈</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap"
+    />
+    <style>
+      :root {
+        --bg-deep: #07050a;
+        --bg-wine: #160817;
+        --bg-modal: rgba(12, 7, 15, 0.96);
+
+        --neon-rose: #ff2a6d;
+        --neon-violet: #b829ff;
+        --amber-glow: #ffb84d;
+        --text-pale: #f2e6ec;
+
+        --glass-card: rgba(24, 12, 28, 0.75);
+        --glass-card-alt: rgba(14, 7, 18, 0.88);
+        --glass-blur: blur(28px);
+
+        --border-psycho: rgba(184, 41, 255, 0.25);
+        --border-rose: rgba(255, 42, 109, 0.4);
+
+        --text: #e1d2db;
+        --text-heading: #fdf5f9;
+        --sub: #a38c9b;
+        --dim: #735e6c;
+
+        --primary-glow: rgba(255, 42, 109, 0.45);
+        --violet-glow: rgba(184, 41, 255, 0.35);
+      }
+
+      *, *::before, *::after { 
+        margin: 0; 
+        padding: 0; 
+        box-sizing: border-box; 
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      html, body {
+        background: transparent !important;
+        min-height: 100vh;
+        font-family: 'Montserrat', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+        color: var(--text);
+        font-size: 14.5px;
+        line-height: 1.85;
+        -webkit-font-smoothing: antialiased;
+        padding-bottom: env(safe-area-inset-bottom, 14px);
+        overflow-x: hidden;
+      }
+
+      .page-wrap {
+        background:
+          radial-gradient(ellipse 90% 60% at 50% -10%, rgba(184, 41, 255, 0.28) 0%, transparent 70%),
+          radial-gradient(ellipse 80% 60% at 90% 90%, rgba(255, 42, 109, 0.22) 0%, transparent 65%),
+          radial-gradient(ellipse 70% 60% at 10% 80%, rgba(76, 15, 84, 0.4) 0%, transparent 65%),
+          linear-gradient(180deg, #120716 0%, #0a040d 55%, #050207 100%);
+        border: 1px solid var(--border-psycho);
+        border-radius: 16px;
+        box-shadow:
+          0 30px 90px rgba(0, 0, 0, 0.95),
+          0 0 70px rgba(184, 41, 255, 0.2),
+          inset 0 0 0 1px rgba(255, 42, 109, 0.15),
+          inset 0 0 50px rgba(184, 41, 255, 0.1);
+        margin: 16px auto;
+        max-width: 980px;
+        overflow: hidden;
+        position: relative;
+        backdrop-filter: var(--glass-blur);
+        -webkit-backdrop-filter: var(--glass-blur);
+      }
+
+      .page-wrap::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; right: 0;
+        height: 2px;
+        background: linear-gradient(90deg, 
+          transparent 0%, 
+          var(--neon-violet) 25%, 
+          var(--neon-rose) 50%, 
+          var(--amber-glow) 75%, 
+          transparent 100%);
+        box-shadow: 0 0 20px var(--neon-rose);
+        z-index: 10;
+      }
+
+      .content {
+        position: relative;
+        z-index: 3;
+        padding: 44px 34px 32px;
+      }
+
+      .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 10px 0 32px;
+        gap: 14px;
+        position: relative;
+      }
+
+      .hero-tag {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.4em;
+        padding: 5px 22px 5px 24px;
+        border-radius: 2px;
+        background: rgba(45, 10, 52, 0.65);
+        border-top: 1px solid var(--border-rose);
+        border-bottom: 1px solid var(--border-psycho);
+        color: var(--text-pale);
+        text-transform: uppercase;
+        white-space: nowrap;
+        box-shadow: 0 0 15px rgba(184, 41, 255, 0.2);
+      }
+
+      .hero-title {
+        font-family: 'Playfair Display', 'Noto Serif SC', serif;
+        font-size: clamp(38px, 8vw, 68px);
+        font-weight: 900;
+        color: var(--text-heading);
+        text-align: center;
+        letter-spacing: 0.2em;
+        line-height: 1.25;
+        text-shadow: 
+          0 0 25px rgba(255, 42, 109, 0.6),
+          0 0 55px rgba(184, 41, 255, 0.4),
+          0 4px 15px rgba(0, 0, 0, 0.95);
+        padding: 0 8px;
+        white-space: nowrap;
+      }
+
+      .hero-sub {
+        font-family: 'Noto Serif SC', serif;
+        font-size: 13.5px;
+        color: var(--amber-glow);
+        letter-spacing: 0.3em;
+        font-weight: 400;
+        text-align: center;
+        opacity: 0.95;
+        text-shadow: 0 0 12px rgba(255, 184, 77, 0.4);
+        line-height: 1.6;
+        padding: 0 10px;
+      }
+
+      .hero-divider {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        width: 240px;
+        margin: 4px 0;
+      }
+      .hero-divider::before,
+      .hero-divider::after {
+        content: '';
+        flex: 1;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, var(--neon-rose), transparent);
+        opacity: 0.6;
+      }
+      .hero-divider-icon {
+        font-size: 12px;
+        color: var(--neon-rose);
+        letter-spacing: 0.2em;
+        filter: drop-shadow(0 0 8px var(--neon-rose));
+      }
+
+      .hero-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 12px;
+        font-weight: 500;
+        letter-spacing: 0.18em;
+        padding: 5px 20px;
+        border-radius: 40px;
+        background: linear-gradient(135deg, rgba(30, 12, 38, 0.85) 0%, rgba(12, 6, 18, 0.95) 100%);
+        border: 1px solid var(--border-psycho);
+        backdrop-filter: var(--glass-blur);
+        -webkit-backdrop-filter: var(--glass-blur);
+        color: var(--text-heading);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.7);
+      }
+      .hero-badge .author-name {
+        color: var(--amber-glow);
+        font-weight: 700;
+      }
+
+      .card {
+        background: linear-gradient(145deg, var(--glass-card) 0%, var(--glass-card-alt) 100%);
+        border: 1px solid var(--border-psycho);
+        border-radius: 12px;
+        margin-bottom: 24px;
+        overflow: hidden;
+        position: relative;
+        backdrop-filter: var(--glass-blur);
+        -webkit-backdrop-filter: var(--glass-blur);
+        box-shadow:
+          0 20px 50px rgba(0, 0, 0, 0.65),
+          inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+      }
+
+      .card-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 15px 24px;
+        background: linear-gradient(90deg, 
+          rgba(184, 41, 255, 0.22) 0%, 
+          rgba(40, 12, 48, 0.5) 55%,
+          rgba(14, 7, 18, 0.3) 100%);
+        border-bottom: 1px solid var(--border-psycho);
+        font-family: 'Noto Serif SC', serif;
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--text-heading);
+        letter-spacing: 0.2em;
+      }
+
+      .card-header-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-width: 0;
+        overflow: visible;
+      }
+
+      .card-header-title {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        min-width: 0;
+      }
+
+      .card-header-ornament {
+        font-family: 'Montserrat', 'Noto Sans SC', sans-serif;
+        font-size: 10.5px;
+        font-weight: 400;
+        color: var(--amber-glow);
+        letter-spacing: 0.22em;
+        opacity: 0.85;
+        white-space: nowrap;
+      }
+
+      .dot {
+        width: 3px;
+        height: 14px;
+        background: linear-gradient(180deg, var(--neon-rose) 0%, var(--neon-violet) 100%);
+        transform: none;
+        box-shadow: 0 0 10px var(--neon-rose);
+        border: none;
+        border-radius: 1px;
+        flex-shrink: 0;
+        margin: 0 4px 0 2px;
+        display: inline-block;
+      }
+
+      .card-body { padding: 24px; }
+
+      .notice {
+        font-size: 14px;
+        color: var(--text);
+        line-height: 2.05;
+        letter-spacing: 0.04em;
+        padding: 20px 24px;
+        background: linear-gradient(135deg, rgba(32, 12, 40, 0.7) 0%, rgba(14, 7, 18, 0.88) 100%);
+        border: 1px solid var(--border-psycho);
+        border-left: 2.5px solid var(--neon-rose);
+        border-radius: 8px;
+        box-shadow: inset 0 2px 15px rgba(0, 0, 0, 0.6);
+        word-break: break-word;
+        text-align: justify;
+      }
+
+      .notice-alert {
+        padding: 14px 20px;
+        font-size: 13.5px;
+        line-height: 1.8;
+        border-radius: 8px;
+        background: linear-gradient(135deg, rgba(70, 10, 40, 0.45) 0%, rgba(24, 5, 30, 0.75) 100%);
+        border: 1px solid var(--border-rose);
+        border-left: 2.5px solid var(--neon-rose);
+        word-break: break-word;
+      }
+      .notice-alert .hl { 
+        color: #ff75a0; 
+        font-weight: 600; 
+        text-shadow: 0 0 12px rgba(255, 42, 109, 0.5);
+      }
+
+      .portrait-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+      }
+
+      .portrait-row-card {
+        display: flex;
+        align-items: stretch;
+        gap: 22px;
+        padding: 20px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, rgba(28, 12, 35, 0.82) 0%, rgba(12, 6, 16, 0.95) 100%);
+        border: 1px solid var(--border-psycho);
+        box-shadow: 
+          0 14px 38px rgba(0, 0, 0, 0.7),
+          inset 0 0 25px rgba(184, 41, 255, 0.08);
+        position: relative;
+        overflow: hidden;
+        transition: border-color 0.35s ease, box-shadow 0.35s ease;
+      }
+
+      .portrait-row-card:hover {
+        border-color: var(--neon-rose);
+        box-shadow: 
+          0 18px 45px rgba(255, 42, 109, 0.25),
+          0 0 28px rgba(184, 41, 255, 0.2),
+          inset 0 0 35px rgba(184, 41, 255, 0.12);
+      }
+
+      .portrait-visual-col {
+        width: 210px;
+        flex-shrink: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .portrait-item {
+        width: 100%;
+        border-radius: 6px;
+        overflow: hidden;
+        background: var(--glass-card-alt);
+        border: 1px solid var(--border-psycho);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8);
+        position: relative;
+        cursor: pointer;
+        perspective: 1000px;
+        -webkit-perspective: 1000px;
+        user-select: none;
+        touch-action: manipulation;
+        transition: transform 0.25s ease, border-color 0.25s ease;
+      }
+      .portrait-item:hover {
+        border-color: var(--neon-rose);
+      }
+      .portrait-item:active {
+        transform: scale(0.97);
+      }
+
+      .portrait-flip-container {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 2 / 3;
+        transform-style: preserve-3d;
+        -webkit-transform-style: preserve-3d;
+        transition: transform 0.65s cubic-bezier(0.25, 1, 0.5, 1);
+      }
+
+      .portrait-img-face {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        backface-visibility: hidden;
+        -webkit-backface-visibility: hidden;
+        transform: translateZ(0);
+        background: rgba(20, 8, 25, 0.7);
+      }
+
+      .portrait-img-front { transform: rotateY(0deg); }
+      .portrait-img-back { transform: rotateY(180deg); }
+
+      .portrait-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        pointer-events: none;
+      }
+
+      .portrait-page-badge {
+        position: absolute;
+        top: 8px;
+        right: 8px;
+        padding: 1px 8px;
+        border-radius: 2px;
+        background: rgba(16, 7, 20, 0.82);
+        border: 1px solid var(--border-psycho);
+        font-size: 10px;
+        color: var(--amber-glow);
+        letter-spacing: 0.08em;
+        z-index: 5;
+        pointer-events: none;
+      }
+
+      .portrait-zoom-btn {
+        width: 100%;
+        margin-top: 10px;
+        padding: 8px 12px;
+        border-radius: 3px;
+        border: 1px solid var(--border-psycho);
+        background: linear-gradient(135deg, rgba(110, 15, 128, 0.65) 0%, rgba(45, 8, 55, 0.85) 100%);
+        color: var(--text-pale);
+        font-family: 'Montserrat', 'Noto Sans SC', sans-serif;
+        font-size: 11.5px;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        cursor: pointer;
+        transition: all 0.25s ease;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+      }
+      .portrait-zoom-btn:hover {
+        background: linear-gradient(135deg, var(--neon-rose) 0%, var(--neon-violet) 100%);
+        border-color: var(--neon-rose);
+        color: #ffffff;
+        box-shadow: 0 4px 15px rgba(255, 42, 109, 0.4);
+      }
+
+      .portrait-poetry-col {
+        flex: 1;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .poetry-col-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid rgba(184, 41, 255, 0.2);
+      }
+
+      .poetry-title-group {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+        min-width: 0;
+      }
+
+      .poetry-rank-badge {
+        font-family: 'Montserrat', 'Noto Sans SC', sans-serif;
+        font-size: 10.5px;
+        font-weight: 600;
+        color: var(--text-pale);
+        background: linear-gradient(135deg, var(--neon-rose) 0%, var(--neon-violet) 100%);
+        border: 1px solid rgba(255, 42, 109, 0.5);
+        padding: 2px 9px;
+        border-radius: 2px;
+        letter-spacing: 0.14em;
+        white-space: nowrap;
+        box-shadow: 0 0 10px rgba(255, 42, 109, 0.3);
+      }
+
+      .poetry-char-name {
+        font-family: 'Noto Serif SC', serif;
+        font-size: 19px;
+        font-weight: 700;
+        color: var(--text-heading);
+        letter-spacing: 0.12em;
+        white-space: nowrap;
+        text-shadow: 0 2px 14px rgba(255, 42, 109, 0.45);
+      }
+
+      .poetry-char-role {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 11px;
+        font-weight: 500;
+        color: var(--amber-glow);
+        letter-spacing: 0.12em;
+        padding: 2px 10px;
+        border-radius: 2px;
+        background: rgba(184, 41, 255, 0.12);
+        border: 1px solid rgba(184, 41, 255, 0.35);
+        white-space: nowrap;
+      }
+
+      .poetry-char-role::before {
+        content: '▪';
+        font-size: 10px;
+        color: var(--neon-rose);
+      }
+
+      .poetry-room-badge {
+        font-size: 11px;
+        color: var(--amber-glow);
+        padding: 3px 12px;
+        border-radius: 20px;
+        background: rgba(45, 10, 52, 0.6);
+        border: 1px solid var(--border-psycho);
+        letter-spacing: 0.14em;
+        font-weight: 500;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .entrance-poem-box {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: relative;
+        padding: 18px 22px 26px 24px;
+        border-radius: 6px;
+        background: 
+          radial-gradient(circle at 12% 50%, rgba(255, 42, 109, 0.15) 0%, transparent 65%),
+          linear-gradient(135deg, rgba(22, 9, 28, 0.92) 0%, rgba(10, 4, 14, 0.96) 100%);
+        border: 1px solid rgba(184, 41, 255, 0.22);
+        border-left: 2.5px solid var(--neon-rose);
+        box-shadow: inset 0 2px 18px rgba(0, 0, 0, 0.8);
+        overflow: hidden;
+      }
+
+      .entrance-preview-text {
+        font-size: 13.5px;
+        line-height: 1.9;
+        letter-spacing: 0.03em;
+        color: rgba(242, 230, 238, 0.92);
+        text-align: justify;
+        word-break: break-word;
+        position: relative;
+        z-index: 2;
+      }
+
+      .three-size {
+        position: absolute;
+        right: 14px;
+        bottom: 10px;
+        font-family: 'Cormorant Garamond', 'Montserrat', sans-serif;
+        font-style: italic;
+        font-weight: 600;
+        font-size: 12px;
+        line-height: 1;
+        color: rgba(184, 41, 255, 0.5);
+        letter-spacing: 0.1em;
+        pointer-events: none;
+        user-select: none;
+        transition: all 0.35s ease;
+      }
+
+      .portrait-row-card:hover .three-size {
+        color: rgba(255, 184, 77, 0.75);
+        letter-spacing: 0.14em;
+      }
+
+      .poetry-col-footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding-top: 4px;
+      }
+
+      .poetry-state-info {
+        font-size: 11.5px;
+        color: var(--sub);
+        letter-spacing: 0.08em;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        white-space: nowrap;
+      }
+      .poetry-state-hl {
+        color: var(--amber-glow);
+        font-weight: 600;
+      }
+
+      .poetry-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .poetry-btn {
+        padding: 7px 18px;
+        border-radius: 3px;
+        font-family: 'Montserrat', 'Noto Sans SC', sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 0.16em;
+        cursor: pointer;
+        transition: all 0.25s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        white-space: nowrap;
+      }
+
+      .poetry-btn-enter {
+        background: linear-gradient(135deg, var(--neon-rose) 0%, var(--neon-violet) 100%);
+        border: 1px solid rgba(255, 42, 109, 0.45);
+        color: #fff;
+        box-shadow: 0 4px 15px rgba(255, 42, 109, 0.4);
+      }
+      .poetry-btn-enter:hover {
+        border-color: var(--text-pale);
+        box-shadow: 0 6px 22px rgba(184, 41, 255, 0.6);
+        transform: translateY(-1px);
+      }
+
+      .play-box {
+        text-align: center;
+        padding: 4px;
+      }
+
+      .play-intro-wrap {
+        margin-bottom: 18px;
+      }
+      .play-intro-heading {
+        font-family: 'Noto Serif SC', serif;
+        font-size: 15.5px;
+        color: var(--amber-glow);
+        font-weight: 700;
+        letter-spacing: 0.24em;
+        margin-bottom: 6px;
+      }
+      .play-intro-text {
+        font-size: 13px;
+        color: var(--sub);
+        line-height: 1.65;
+        letter-spacing: 0.08em;
+      }
+
+      .play-btn-general {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        max-width: 440px;
+        padding: 15px 24px;
+        border-radius: 4px;
+        border: 1px solid var(--neon-rose);
+        background: linear-gradient(135deg, rgba(110, 15, 128, 0.85) 0%, rgba(28, 7, 35, 0.96) 100%);
+        color: var(--text-pale);
+        font-family: 'Montserrat', 'Noto Sans SC', sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0.24em;
+        cursor: pointer;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 
+          0 10px 30px rgba(0, 0, 0, 0.75),
+          0 0 22px rgba(255, 42, 109, 0.3);
+        touch-action: manipulation;
+        transition: all 0.28s ease;
+      }
+      .play-btn-general:hover {
+        border-color: var(--text-pale);
+        color: #ffffff;
+        box-shadow: 
+          0 12px 36px rgba(255, 42, 109, 0.55),
+          0 0 28px rgba(184, 41, 255, 0.35);
+        transform: translateY(-2px);
+      }
+
+      .footer {
+        text-align: center;
+        padding: 24px 0 8px;
+      }
+      .footer-text {
+        font-size: 11.5px;
+        font-weight: 500;
+        color: var(--dim);
+        letter-spacing: 0.35em;
+      }
+
+      .modal-mask {
+        position: fixed;
+        inset: 0;
+        z-index: 999;
+        display: none;
+        background: rgba(5, 2, 8, 0.88);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+      }
+      .modal-mask.open {
+        display: block;
+      }
+
+      .preview-box {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        width: fit-content;
+        max-width: 80vw;
+        border-radius: 10px;
+        border: 1px solid var(--neon-rose);
+        background: rgba(14, 7, 18, 0.96);
+        overflow: hidden;
+        box-shadow: 0 25px 65px rgba(0, 0, 0, 0.96), 0 0 40px rgba(255, 42, 109, 0.35);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        animation: modalPopIn 0.22s cubic-bezier(0.2, 0.8, 0.3, 1);
+      }
+
+      @keyframes modalPopIn {
+        from { transform: translateX(-50%) scale(0.92); opacity: 0; }
+        to { transform: translateX(-50%) scale(1); opacity: 1; }
+      }
+
+      .preview-modal-img {
+        width: auto;
+        height: auto;
+        max-width: 80vw;
+        object-fit: contain;
+        display: block;
+        background: #050207;
+      }
+
+      .preview-modal-caption {
+        padding: 12px 16px;
+        font-size: 13px;
+        color: var(--amber-glow);
+        letter-spacing: 0.08em;
+        text-align: center;
+        width: 100%;
+        background: rgba(18, 8, 24, 0.98);
+        border-top: 1px solid var(--border-psycho);
+        line-height: 1.5;
+      }
+
+      .preview-modal-close {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background: rgba(0, 0, 0, 0.75);
+        border: 1px solid var(--neon-rose);
+        color: var(--text-pale);
+        font-size: 15px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s ease;
+        z-index: 10;
+      }
+
+      .preview-modal-close:hover {
+        background: var(--neon-rose);
+        color: #ffffff;
+      }
+
+      @media (max-width: 680px) {
+        .page-wrap {
+          margin: 4px auto;
+          border-radius: 10px;
+        }
+        .content {
+          padding: 20px 12px 16px;
+        }
+
+        .hero {
+          padding: 6px 0 20px;
+          gap: 12px;
+        }
+        .hero-tag {
+          font-size: 10px;
+          letter-spacing: 0.2em;
+          padding: 4px 12px;
+        }
+        .hero-title {
+          font-size: clamp(30px, 9vw, 42px);
+          letter-spacing: 0.1em;
+          padding: 0 4px;
+        }
+        .hero-sub {
+          font-size: 12px;
+          letter-spacing: 0.14em;
+          line-height: 1.5;
+        }
+        .hero-divider {
+          width: 180px;
+        }
+
+        .card {
+          border-radius: 8px;
+          margin-bottom: 16px;
+        }
+
+        .card-header {
+          padding: 12px 16px;
+          font-size: 13.5px;
+          letter-spacing: 0.1em;
+        }
+        .card-header-left {
+          gap: 8px;
+          min-width: 0;
+          overflow: visible;
+        }
+        .card-header-ornament {
+          display: none;
+        }
+
+        .dot {
+          width: 3px;
+          height: 12px;
+        }
+
+        .card-body {
+          padding: 14px 12px;
+        }
+        .notice {
+          padding: 14px;
+          font-size: 13px;
+          line-height: 1.85;
+        }
+        .notice-alert {
+          padding: 12px 14px;
+          font-size: 12.5px;
+          line-height: 1.7;
+        }
+
+        .portrait-row-card {
+          flex-direction: column;
+          align-items: center;
+          padding: 16px 12px;
+          gap: 14px;
+          border-radius: 8px;
+        }
+        .portrait-visual-col {
+          width: 100%;
+          max-width: 200px;
+        }
+        .portrait-poetry-col {
+          width: 100%;
+          gap: 10px;
+        }
+
+        .poetry-col-header {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding-bottom: 6px;
+          gap: 6px;
+        }
+        .poetry-title-group {
+          gap: 6px;
+        }
+        .poetry-rank-badge {
+          font-size: 10px;
+          padding: 1px 6px;
+          letter-spacing: 0.08em;
+        }
+        .poetry-char-name {
+          font-size: 17px;
+          letter-spacing: 0.08em;
+        }
+        .poetry-char-role {
+          font-size: 10.5px;
+          padding: 2px 7px;
+          letter-spacing: 0.08em;
+        }
+        .poetry-room-badge {
+          font-size: 10.5px;
+          padding: 2px 8px;
+          letter-spacing: 0.08em;
+        }
+
+        .entrance-poem-box {
+          padding: 14px 16px 24px;
+          border-radius: 6px;
+        }
+        .entrance-preview-text {
+          font-size: 12.5px;
+          line-height: 1.8;
+        }
+        .three-size {
+          right: 8px;
+          bottom: 6px;
+          font-size: 10px;
+        }
+
+        .poetry-col-footer {
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: center;
+          gap: 8px;
+          padding-top: 2px;
+        }
+        .poetry-state-info {
+          font-size: 11.5px;
+          letter-spacing: 0.02em;
+        }
+        .poetry-btn {
+          padding: 6px 14px;
+          font-size: 11.5px;
+          letter-spacing: 0.1em;
+        }
+
+        .preview-box {
+          max-width: 80vw;
+          border-radius: 8px;
+        }
+        .preview-modal-img {
+          max-width: 80vw;
+        }
+        .preview-modal-caption {
+          padding: 9px 12px;
+          font-size: 12px;
+        }
+
+        .play-btn-general {
+          font-size: 13px;
+          letter-spacing: 0.16em;
+          padding: 12px 16px;
+        }
+        .play-intro-heading {
+          font-size: 14px;
+          letter-spacing: 0.16em;
+        }
+        .play-intro-text {
+          font-size: 12px;
+          line-height: 1.6;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-wrap">
+      <div class="content">
+
+        <div class="hero">
+          <div class="hero-title">妓女从良的教师妈妈</div>
+          <div class="hero-divider"><span class="hero-divider-icon">✦</span></div>
+          <div class="hero-badge"><span class="author-name">作者：JOJONAK</span> · 版本：v1.3</div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-left">
+              <span class="dot"></span>
+              <span class="card-header-title">女主预览</span>
+            </div>
+            <span class="card-header-ornament">PRIVATE MUSE</span>
+          </div>
+          <div class="card-body">
+            <div class="portrait-grid" id="portraitGrid"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-left">
+              <span class="dot"></span>
+              <span class="card-header-title">支持作者</span>
+            </div>
+            <span class="card-header-ornament">SUPPORT THE AUTHOR</span>
+          </div>
+          <div class="card-body">
+            <div class="play-box">
+              <div class="play-intro-wrap">
+                <div class="play-intro-heading">喜欢这张卡？</div>
+                <div class="play-intro-text">
+                  点击下方按钮进入Discord原帖，支持作者，或提出你的宝贵建议
+                </div>
+              </div>
+
+              <button class="play-btn-general" type="button" onclick="openDiscord()">
+                <span>✦ 进入Discord ✦</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div class="card-header-left">
+              <span class="dot"></span>
+              <span class="card-header-title">使用声明</span>
+            </div>
+            <span class="card-header-ornament">CONFIDENTIAL</span>
+          </div>
+          <div class="card-body">
+            <div class="notice-alert">
+              本角色卡<span class="hl">免费</span>发布，<span class="hl">永久禁止</span>任何<span class="hl">商用与倒卖</span>行为。
+            </div>
+          </div>
+        </div>
+
+        <div class="footer">
+          <div class="footer-text">严 禁 盗 卡 · 违 者 必 究</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-mask" id="imagePreviewModal" onclick="closeImagePreview()">
+      <div class="preview-box" id="imagePreviewBox" onclick="event.stopPropagation()">
+        <button class="preview-modal-close" type="button" onclick="closeImagePreview()">✕</button>
+        <img id="previewModalImg" class="preview-modal-img" src="" alt="立绘全览" />
+        <div id="previewModalCaption" class="preview-modal-caption"></div>
+      </div>
+    </div>
+
+    <script>
+      var PORTRAITS = [
+        {
+          name: '骑屌女王·白泠月',
+          swipeId: 1,
+          room: '数学系 · 阶梯教室',
+          meta: '38岁 · 168cm · D杯',
+          threeSize: 'B90 · W62 · H92',
+          preview: ' 38岁，出身书香世家，天生极高性欲。早年在红灯区以"骑屌女王"之名名声大噪，退圈后应聘入高等学府。她暗中将儿子——也就是你——培养成粗长马屌留作私用。人前冷峻自持、波澜不惊，私下则会化身你的私人名妓。她对情色欢爱毫无道德羞耻，反而将随时可能身败名裂、社会性死亡的身份危机视为至高无上的催情剂——越是站在地位崩塌的边缘，体内因刺激而爆发的性欲便越发狂暴，将背德的惊险化作极致的欢愉。',
+          images: [
+            'https://imgur.la/images/2026/11/21/ComfyUI_03747_.png',
+            'https://imgur.la/images/2026/11/21/ComfyUI_03737_.png',
+            'https://imgur.la/images/2026/11/21/ComfyUI_03746_.png'
+          ],
+          descs: ['壹', '贰', '叁']
+        },
+        {
+          name: '清纯系花·林汐',
+          swipeId: 2,
+          room: '教学楼拐角 · 香樟树下',
+          meta: '22岁 · 168cm · B杯',
+          threeSize: 'B83 · W58 · H85',
+          preview: ' 22岁，你同学吕貌的女朋友，清纯寡言、举止儒雅的学姐。吕貌是你的同班同学——表面道貌岸然，实则吃软饭、骗钱骗身的人渣。他还不知道，女友温柔包容的微笑之下，藏着一颗空虚而驯顺、内里翻涌着强烈肉欲的心。但凡他能把眼睛从聊骚的手机上挪开一秒，就一定能注意到她在潜意识驱使下做出的那些勾人犯罪的小动作。好在，他再也不会有这个机会了。',
+          images: [
+            'https://imgur.la/images/2026/11/21/ComfyUI_03731_.png',
+            'https://imgur.la/images/2026/11/21/ComfyUI_03773_.png',
+            'https://imgur.la/images/2026/11/21/ComfyUI_03769_.png'
+          ],
+          descs: ['壹', '贰', '叁']
+        },
+        {
+          name: '放浪母猪·沈曼云',
+          swipeId: 3,
+          room: '校长办公室',
+          meta: '50岁 · 169cm · E杯',
+          threeSize: 'B98 · W64 · H96',
+          preview: ' 50岁，云港市大学的美艳女校长，人前温文尔雅、知书达理，如春风般备受师生敬仰；私下却常年压抑着对肉欲与屈辱的病态饥渴，骨子里是只有被践踏支配才能痛快的极致抖M。全校师生眼里的女神，竟是头会躲在办公室里用假鸡巴把自己插到翻白眼的母猪。一旦东窗事发，云港大学必定陷入幻灭的大混乱；而在那一天到来之前，这名贵妇校长依旧会带着如丝媚眼，在众人眼皮底下把手指慢慢滑入那片湿热黏腻的裙底秘境。',
+          images: [
+            'https://imgur.la/images/2026/11/20/ComfyUI_03680_.png',
+            'https://imgur.la/images/2026/11/20/ComfyUI_03698_.png',
+            'https://imgur.la/images/2026/11/20/ComfyUI_03702_.png'
+          ],
+          descs: ['壹', '贰', '叁']
+        },
+        {
+          name: '娇惯雌小鬼·沈琦儿',
+          swipeId: 4,
+          room: '奶糖屋 · 女仆咖啡厅',
+          meta: '16岁 · 158cm · A杯',
+          threeSize: 'B78 · W56 · H80',
+          preview: '16岁，沈曼云的独孙女，被娇惯大的雌小鬼，也是云港市小有名气的萝莉coser，眼下在女仆咖啡厅兼职女仆。她嚣张跋扈、满嘴脏话，以拱火挑衅、看男人失态为乐；这看似胡闹的做派其实是在筛选目标——她正渴望着一个能支配自己、惩罚自己越界行为的雄性。她就像高塔里等待骑士的公主，只不过这位公主的理想型要能一边抽她屁股一边把她抱起来猛操——当然，鸡巴也要够大。',
+          images: [
+            'https://imgur.la/images/2026/11/22/ComfyUI_03818_.png',
+            'https://imgur.la/images/2026/11/22/ComfyUI_03822_.png',
+            'https://imgur.la/images/2026/11/22/ComfyUI_03808_.png'
+          ],
+          descs: ['壹', '贰', '叁']
+        }
+      ];
+
+      var cardStates = PORTRAITS.map(function() {
+        return { currentIndex: 0, angle: 0 };
+      });
+
+      function flipPortraitCard(idx) {
+        var state = cardStates[idx];
+        var data = PORTRAITS[idx];
+        var total = data.images.length;
+
+        state.angle += 180;
+        state.currentIndex = (state.currentIndex + 1) % total;
+
+        var inner = document.getElementById('card-inner-' + idx);
+        var frontImg = document.getElementById('front-img-' + idx);
+        var backImg = document.getElementById('back-img-' + idx);
+        var badge = document.getElementById('page-badge-' + idx);
+
+        if (inner) inner.style.transform = 'rotateY(' + state.angle + 'deg)';
+        if (badge) badge.textContent = (state.currentIndex + 1) + '/' + total;
+
+        var isBackFacingViewer = (state.angle / 180) % 2 === 1;
+        var nextNextIdx = (state.currentIndex + 1) % total;
+
+        setTimeout(function() {
+          if (isBackFacingViewer) {
+            if (frontImg) frontImg.src = data.images[nextNextIdx];
+          } else {
+            if (backImg) backImg.src = data.images[nextNextIdx];
+          }
+        }, 300);
+      }
+
+      function openPortraitPreview(idx) {
+        var item = PORTRAITS[idx];
+        if (!item) return;
+        var state = cardStates[idx];
+        var currentIdx = (state && typeof state.currentIndex === 'number') ? state.currentIndex : 0;
+        var total = item.images.length;
+        var src = item.images[currentIdx] || item.images[0];
+
+        var modal = document.getElementById('imagePreviewModal');
+        var box = document.getElementById('imagePreviewBox');
+        var img = document.getElementById('previewModalImg');
+        var caption = document.getElementById('previewModalCaption');
+        var anchor = document.getElementById('portrait-card-' + idx);
+
+        if (modal && box && img) {
+          if (caption) {
+            caption.innerHTML = '<strong style="color:var(--text-heading);">' + item.name + '</strong>' +
+              (item.meta ? '<br><span style="font-size:12px;opacity:0.85;">' + item.meta + '</span>' : '') +
+              '<br><span style="font-size:11px;opacity:0.6;">第 ' + (currentIdx + 1) + ' / ' + total + ' 页</span>';
+          }
+          modal.classList.add('open');
+          img.onload = function() {
+            placeModalInVisibleArea(modal, box, anchor, null, true);
+          };
+          img.src = src;
+          placeModalInVisibleArea(modal, box, anchor, null, true);
+        }
+      }
+
+      function renderPortraits() {
+        var grid = document.getElementById('portraitGrid');
+        if (!grid) return;
+        grid.innerHTML = '';
+
+        var romanNums = ['I', 'II', 'III', 'IV'];
+
+        PORTRAITS.forEach(function(item, idx) {
+          item.images.forEach(function(src) {
+            var preload = new Image();
+            preload.src = src;
+          });
+
+          var nameParts = item.name.split('·');
+          var roleTag = nameParts[0] || '绝色佳人';
+          var charName = nameParts[1] || item.name;
+
+          var total = item.images.length;
+          var initialFront = item.images[0];
+          var initialBack = item.images[1] || item.images[0];
+
+          var rowEl = document.createElement('div');
+          rowEl.className = 'portrait-row-card';
+
+          rowEl.innerHTML =
+            '<div class="portrait-visual-col">' +
+              '<div class="portrait-item" id="portrait-card-' + idx + '" title="点击翻页">' +
+                '<div class="portrait-flip-container" id="card-inner-' + idx + '">' +
+                  '<div class="portrait-img-face portrait-img-front">' +
+                    '<img id="front-img-' + idx + '" class="portrait-img" src="' + initialFront + '" alt="' + item.name + '" loading="lazy" />' +
+                  '</div>' +
+                  '<div class="portrait-img-face portrait-img-back">' +
+                    '<img id="back-img-' + idx + '" class="portrait-img" src="' + initialBack + '" alt="' + item.name + '" loading="lazy" />' +
+                  '</div>' +
+                '</div>' +
+                '<span class="portrait-page-badge" id="page-badge-' + idx + '">1/' + total + '</span>' +
+              '</div>' +
+              '<button type="button" class="portrait-zoom-btn" data-zoom="' + idx + '">✦ 点击放大</button>' +
+            '</div>' +
+
+            '<div class="portrait-poetry-col">' +
+              '<div class="poetry-col-header">' +
+                '<div class="poetry-title-group">' +
+                  '<span class="poetry-rank-badge">NO. ' + (romanNums[idx] || (idx + 1)) + '</span>' +
+                  '<span class="poetry-char-name">' + charName + '</span>' +
+                  '<span class="poetry-char-role">' + roleTag + '</span>' +
+                '</div>' +
+              '</div>' +
+
+              '<div class="entrance-poem-box">' +
+                '<div class="entrance-preview-text">' + (item.preview || '') + '</div>' +
+                '<span class="three-size">' + (item.threeSize || '') + '</span>' +
+              '</div>' +
+
+              '<div class="poetry-col-footer">' +
+                '<div class="poetry-state-info">' +
+                  '<span class="poetry-state-hl">' + (item.meta || '') + '</span>' +
+                '</div>' +
+                '<div class="poetry-actions">' +
+                  '<button type="button" class="poetry-btn poetry-btn-enter" data-enter="' + idx + '">✦ 选她进入</button>' +
+                '</div>' +
+              '</div>' +
+            '</div>';
+
+          var portraitCard = rowEl.querySelector('#portrait-card-' + idx);
+          var enterBtn = rowEl.querySelector('[data-enter="' + idx + '"]');
+          var zoomBtn = rowEl.querySelector('[data-zoom="' + idx + '"]');
+
+          if (portraitCard) {
+            portraitCard.onclick = function() { flipPortraitCard(idx); };
+          }
+          if (enterBtn) {
+            enterBtn.onclick = function() { enterCharacterRoom(idx); };
+          }
+          if (zoomBtn) {
+            zoomBtn.onclick = function() { openPortraitPreview(idx); };
+          }
+
+          grid.appendChild(rowEl);
+        });
+      }
+
+      function getVisibleViewportBounds(maskEl, triggerEl, clickEvent) {
+        var maskH = maskEl.clientHeight || document.documentElement.scrollHeight || window.innerHeight;
+        try {
+          if (window.frameElement && window.parent) {
+            var iframeRect = window.frameElement.getBoundingClientRect();
+            var vTop = 0;
+            var vBottom = window.parent.innerHeight || 800;
+
+            var chatContainer = window.parent.document.getElementById('chat');
+            if (chatContainer) {
+              var chatRect = chatContainer.getBoundingClientRect();
+              vTop = Math.max(vTop, chatRect.top);
+              vBottom = Math.min(vBottom, chatRect.bottom);
+            }
+
+            var visibleTop = Math.max(0, vTop - iframeRect.top);
+            var visibleBottom = Math.min(maskH, vBottom - iframeRect.top);
+
+            if (visibleBottom > visibleTop + 140) {
+              return {
+                top: visibleTop,
+                bottom: visibleBottom,
+                height: visibleBottom - visibleTop,
+                exact: true
+              };
+            }
+          }
+        } catch (e) {
+        }
+
+        if (window.innerHeight < maskH - 50) {
+          return {
+            top: 0,
+            bottom: window.innerHeight,
+            height: window.innerHeight,
+            exact: true
+          };
+        }
+
+        var centerY = maskH / 2;
+        if (clickEvent && typeof clickEvent.clientY === 'number') {
+          centerY = clickEvent.clientY;
+        } else if (triggerEl && triggerEl.getBoundingClientRect) {
+          var rect = triggerEl.getBoundingClientRect();
+          centerY = rect.top + rect.height / 2;
+        }
+        var estHalf = 280;
+        var estTop = Math.max(0, centerY - estHalf);
+        var estBottom = Math.min(maskH, centerY + estHalf);
+        return {
+          top: estTop,
+          bottom: estBottom,
+          height: estBottom - estTop,
+          exact: false
+        };
+      }
+
+      function placeModalInVisibleArea(maskEl, boxEl, triggerEl, clickEvent, isImagePreview) {
+        if (!maskEl || !boxEl) return;
+        var bounds = getVisibleViewportBounds(maskEl, triggerEl, clickEvent);
+
+        if (isImagePreview) {
+          var imgEl = document.getElementById('previewModalImg');
+          if (imgEl) {
+            var maxAllowedImgH = Math.max(160, Math.round(bounds.height * 0.8));
+            imgEl.style.maxHeight = maxAllowedImgH + 'px';
+            imgEl.style.maxWidth = '';
+          }
+        }
+
+        var boxH = boxEl.offsetHeight || 260;
+        var centerY = bounds.top + bounds.height / 2;
+        var topPos = centerY - boxH / 2;
+
+        var minTop = bounds.top + 12;
+        var maxTop = Math.max(minTop, bounds.bottom - boxH - 12);
+        topPos = Math.max(minTop, Math.min(maxTop, topPos));
+
+        boxEl.style.top = Math.round(topPos) + 'px';
+
+        if (!bounds.exact && boxEl.scrollIntoView) {
+          setTimeout(function() {
+            boxEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }, 25);
+        }
+      }
+
+      function closeImagePreview() {
+        var modal = document.getElementById('imagePreviewModal');
+        if (modal) modal.classList.remove('open');
+      }
+
+      function scrollToChatView() {
+        var chatEl = document.getElementById('chat') || 
+                     document.querySelector('.mes_text') || 
+                     document.getElementById('send_form') || 
+                     document.body;
+        if (chatEl && chatEl.scrollIntoView) {
+          chatEl.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+
+      async function enterCharacterRoom(characterIdx) {
+        var item = PORTRAITS[characterIdx];
+        if (!item) return;
+
+        var targetSwipeId = typeof item.swipeId === 'number' ? item.swipeId : characterIdx;
+
+        try {
+          if (typeof getChatMessages === 'function' && typeof setChatMessage === 'function') {
+            var messages = await getChatMessages('0', { include_swipe: true });
+            if (messages && messages[0] && Array.isArray(messages[0].swipes)) {
+              var swipes = messages[0].swipes;
+
+              if (swipes[targetSwipeId] !== undefined) {
+                await setChatMessage(swipes[targetSwipeId], 0, {
+                  swipe_id: targetSwipeId,
+                  refresh: 'display_and_render_current',
+                });
+                scrollToChatView();
+                return;
+              } else {
+                console.warn('未找到指定开场 ID: ' + targetSwipeId);
+              }
+            }
+          }
+        } catch (e) {
+          console.error('切换开场失败:', e);
+        }
+        scrollToChatView();
+      }
+
+      var DISCORD_URL = 'https://discord.com/channels/1380075940285124724/1549736625842421853';
+
+      function openDiscord() {
+        window.open(DISCORD_URL, '_blank');
+      }
+
+      renderPortraits();
+    </script>
+  </body>
